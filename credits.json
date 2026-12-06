@@ -1,6 +1,6 @@
 {
  "disclaimer": "This site only displays data maintained by the Nonograms Katana community. The puzzles, lists and categories are created and curated by players — not by this site. Huge thanks to everyone who maintains the lists and adds XP/type values.",
- "generated": "2026-11-29",
+ "generated": "2026-12-06",
  "lists": [
   {
    "id": "191904",
@@ -17,10 +17,10 @@
     },
     {
      "name": "Thistle",
-     "count": 510
+     "count": 521
     }
    ],
-   "total": 2487
+   "total": 2498
   },
   {
    "id": "238184",
@@ -61,10 +61,10 @@
     },
     {
      "name": "SOP",
-     "count": 311
+     "count": 328
     }
    ],
-   "total": 3102
+   "total": 3119
   },
   {
    "id": "187784",
@@ -80,7 +80,7 @@
     },
     {
      "name": "DAM091",
-     "count": 86
+     "count": 88
     },
     {
      "name": "Effti",
@@ -91,7 +91,7 @@
      "count": 1
     }
    ],
-   "total": 1226
+   "total": 1228
   },
   {
    "id": "233518",
@@ -103,10 +103,10 @@
    "contributors": [
     {
      "name": "Effti",
-     "count": 1038
+     "count": 1056
     }
    ],
-   "total": 1038
+   "total": 1056
   },
   {
    "id": "187748",
@@ -118,7 +118,7 @@
    "contributors": [
     {
      "name": "Effti",
-     "count": 2122
+     "count": 2145
     },
     {
      "name": "ZYANKALIA",
@@ -129,7 +129,7 @@
      "count": 1
     }
    ],
-   "total": 2178
+   "total": 2201
   },
   {
    "id": "191702",
